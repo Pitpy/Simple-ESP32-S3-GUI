@@ -6,8 +6,7 @@ This project has been refactored to use a clean, modular structure with organize
 
 ```
 ESP32-S3-GUI/
-├── esp32-s3.cpp                    # Original monolithic code (preserved)
-├── esp32-s3-refactored.cpp         # New main file using modular structure
+├── main.cpp                        # Main file using modular structure
 ├── README.md                       # This documentation
 └── src/
     ├── screens/                     # Screen implementations
