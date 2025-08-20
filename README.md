@@ -86,7 +86,7 @@ To use actual Noto Sans Lao font:
 Use the new modular main file:
 
 ```cpp
-// Use esp32-s3-refactored.cpp instead of esp32-s3.cpp
+// Use main.cpp instead of esp32-s3.cpp
 ```
 
 ### Features
